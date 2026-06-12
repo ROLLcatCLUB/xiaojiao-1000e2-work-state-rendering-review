@@ -1,0 +1,77 @@
+{
+  "stage_code": "1000E2_WORK_STATE_TO_DYNAMIC_PANEL_RENDERING",
+  "items": [
+    {
+      "label": "stage identity",
+      "pass": true
+    },
+    {
+      "label": "E1_R1 visual baseline preserved",
+      "pass": true
+    },
+    {
+      "label": "work_state fixture created",
+      "pass": true
+    },
+    {
+      "label": "Work View Composer contract created",
+      "pass": true
+    },
+    {
+      "label": "dynamic panel payload created",
+      "pass": true
+    },
+    {
+      "label": "states include welcome role scope rhythm events materials completion dashboard_preview",
+      "pass": true
+    },
+    {
+      "label": "each state exposes visible_panel question options known_fields missing_fields available_actions next_state",
+      "pass": true
+    },
+    {
+      "label": "renderer derives page from state",
+      "pass": true
+    },
+    {
+      "label": "Chinese progress labels",
+      "pass": true
+    },
+    {
+      "label": "no default selected teacher choices",
+      "pass": true
+    },
+    {
+      "label": "no teacher-facing engineering terms",
+      "pass": true
+    },
+    {
+      "label": "short-label teacher-facing copy only",
+      "pass": true
+    },
+    {
+      "label": "dashboard panels include teaching work plan week graph today items",
+      "pass": true
+    },
+    {
+      "label": "no real frontend modification",
+      "pass": true
+    },
+    {
+      "label": "no runtime connection",
+      "pass": true
+    },
+    {
+      "label": "no provider/model/database/memory/Feishu/formal export",
+      "pass": true
+    },
+    {
+      "label": "did not enter E3",
+      "pass": true
+    },
+    {
+      "label": "manifest ZIP alignment",
+      "pass": true
+    }
+  ]
+}

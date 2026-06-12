@@ -1,0 +1,276 @@
+{
+  "package_code": "1000_XIAOJIAO_TEACHER_JARVIS_WORKBENCH_PLANNING_PACKAGE",
+  "stage_code": "1000E1_R1_ART_TEACHER_PRE_CLASS_WORKBENCH_GUIDED_ONBOARDING_STATIC_MOCK",
+  "stage_name": "Art Teacher Pre-Class Workbench Guided Onboarding Static Mock",
+  "stage_type": "guided_onboarding_static_mock_only",
+  "final_status_target": "XIAOJIAO_ART_TEACHER_PRE_CLASS_WORKBENCH_GUIDED_ONBOARDING_STATIC_MOCK_PASS",
+  "source_files": [
+    "docs/foundation/xiaojiao_art_teacher_pre_class_workbench_implementation_blueprint_1000E0.json",
+    "docs/foundation/xiaojiao_art_teacher_pre_class_workbench_static_layout_mock_1000E1.json",
+    "docs/audit/xiaojiao_art_teacher_pre_class_workbench_static_layout_mock_1000E1_result.json"
+  ],
+  "source_review_input": "Claude design baseline accepted by user: single-step immersive guided onboarding, Xiaojiao as host, less card/admin feeling.",
+  "teacher_facing_name": "建立本学期工作空间",
+  "internal_design_name": "Xiaojiao Guided Onboarding",
+  "persona_policy": {
+    "anthropomorphic": true,
+    "role": "AI teaching assistant",
+    "may_use_xiaojiao_speaker": true,
+    "may_use_first_person": true,
+    "not_real_human_claim": true,
+    "avoid_cute_or_customer_service_tone": true
+  },
+  "design_principles": [
+    "single step immersive guided onboarding",
+    "Xiaojiao is the host, not a system prompt",
+    "first screen is welcome only",
+    "one question per step",
+    "choices before free text",
+    "warm white background",
+    "maximum content width around 640px",
+    "few borders, few shadows, few dividers",
+    "no engineering terms in teacher-facing mock",
+    "completion shows only minimal next actions",
+    "not a three-column admin dashboard"
+  ],
+  "pages": [
+    {
+      "id": "welcome",
+      "file": "samples/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/welcome_1000E1_R1.html",
+      "title": "欢迎层",
+      "kind": "welcome",
+      "headline": "你好，我是小教。很高兴认识你。",
+      "body": "我来帮你把这学期的工作空间建起来。",
+      "primary": "开始建立工作空间",
+      "secondary": "稍后再说",
+      "progress": 0
+    },
+    {
+      "id": "step_role",
+      "file": "samples/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_role_1000E1_R1.html",
+      "title": "步骤层 · 角色",
+      "kind": "step",
+      "headline": "你本学期主要是什么角色？",
+      "body": "选一个最贴近你实际情况的就行。",
+      "choices": [
+        "学科教师",
+        "学科组长",
+        "行政兼课",
+        "校长 / 管理者",
+        "其他角色"
+      ],
+      "primary": "就是这个，继续",
+      "secondary": "",
+      "progress": 1
+    },
+    {
+      "id": "step_scope",
+      "file": "samples/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_scope_1000E1_R1.html",
+      "title": "步骤层 · 学科与年级",
+      "kind": "grouped_step",
+      "headline": "你本学期主要教哪几个年级，什么学科？",
+      "body": "可以多选，有几个选几个。",
+      "groups": [
+        {
+          "label": "学科",
+          "choices": [
+            "语文",
+            "数学",
+            "英语",
+            "美术",
+            "音乐",
+            "科学",
+            "体育",
+            "信息技术"
+          ],
+          "style": "pill"
+        },
+        {
+          "label": "年级",
+          "choices": [
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ],
+          "style": "circle"
+        }
+      ],
+      "primary": "选好了，继续",
+      "secondary": "跳过这步",
+      "progress": 2
+    },
+    {
+      "id": "step_rhythm",
+      "file": "samples/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_rhythm_1000E1_R1.html",
+      "title": "步骤层 · 学期与课务",
+      "kind": "grouped_step",
+      "headline": "这个学期是哪一学期？课务大概是什么节奏？",
+      "body": "不确定的先留空，后面随时可以改。",
+      "groups": [
+        {
+          "label": "学期",
+          "choices": [
+            "2025-2026 第二学期",
+            "2026-2027 第一学期",
+            "自定义学期"
+          ],
+          "style": "pill"
+        },
+        {
+          "label": "每班每周课时",
+          "choices": [
+            "1 节",
+            "2 节",
+            "3 节及以上",
+            "不固定"
+          ],
+          "style": "pill"
+        },
+        {
+          "label": "班级数量",
+          "choices": [
+            "1-4 个班",
+            "5-8 个班",
+            "9 个班以上"
+          ],
+          "style": "pill"
+        }
+      ],
+      "primary": "差不多就这样，继续",
+      "secondary": "跳过这步",
+      "progress": 3
+    },
+    {
+      "id": "step_events",
+      "file": "samples/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_events_1000E1_R1.html",
+      "title": "步骤层 · 活动安排",
+      "kind": "step",
+      "headline": "这学期有没有需要提前安排的事？",
+      "body": "比如公开课、创艺节、期末展评。",
+      "choices": [
+        "创艺节",
+        "公开课",
+        "期末展评",
+        "运动会",
+        "校本活动",
+        "教研公开周",
+        "暂时没有"
+      ],
+      "primary": "记好了，继续",
+      "secondary": "暂时没有，跳过",
+      "progress": 4
+    },
+    {
+      "id": "step_materials",
+      "file": "samples/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_materials_1000E1_R1.html",
+      "title": "步骤层 · 教材目录",
+      "kind": "choice_cards",
+      "headline": "教材目录现在要加进来吗？",
+      "body": "加了之后排课会更准一些，但不急。",
+      "cards": [
+        {
+          "title": "现在加进来",
+          "desc": "粘贴目录文字，或上传教材文件。"
+        },
+        {
+          "title": "稍后再补，不急",
+          "desc": "先建立工作台，教材目录随时可以加。"
+        }
+      ],
+      "primary": "建立我的工作台",
+      "secondary": "",
+      "progress": 5
+    },
+    {
+      "id": "completion",
+      "file": "samples/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/completion_1000E1_R1.html",
+      "title": "完成层",
+      "kind": "completion",
+      "headline": "好了，工作空间建好了。",
+      "body": "教材目录可以随时补充进来。",
+      "primary": "生成教学工作计划草稿",
+      "secondary": "直接进工作台",
+      "progress": 5
+    },
+    {
+      "id": "dashboard_preview",
+      "file": "samples/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/dashboard_preview_1000E1_R1.html",
+      "title": "工作台预览",
+      "kind": "dashboard",
+      "headline": "教师工作台预览",
+      "body": "完成引导后，工作对象开始展开。",
+      "progress": 5
+    }
+  ],
+  "sufficiency_policy": {
+    "blocking_required": [
+      "role_profile",
+      "subject",
+      "semester",
+      "grade_or_class_scope"
+    ],
+    "recommended_required": [
+      "weekly_lessons",
+      "class_count",
+      "school_calendar",
+      "activity_week",
+      "textbook_version"
+    ],
+    "precision_required": [
+      "textbook_catalog",
+      "unit_sequence",
+      "lesson_topic_list",
+      "assessment_requirements"
+    ],
+    "draft_allowed_message": "可先生成草稿，教材目录和校历待复核"
+  },
+  "forbidden_visible_patterns": [
+    "系统提示",
+    "初始化",
+    "新手引导",
+    "配置",
+    "Sufficiency Gate",
+    "blocking_required",
+    "precision_required",
+    "static mock",
+    "validator"
+  ],
+  "screenshots": [
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/welcome_desktop.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_role_desktop.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_scope_desktop.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_rhythm_desktop.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_events_desktop.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_materials_desktop.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/completion_desktop.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/dashboard_preview_desktop.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/welcome_mobile.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_role_mobile.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_scope_mobile.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_rhythm_mobile.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_events_mobile.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/step_materials_mobile.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/completion_mobile.png",
+    "docs/audit/screenshots/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1/dashboard_preview_mobile.png"
+  ],
+  "boundary_flags_required": {
+    "database_written": false,
+    "memory_written": false,
+    "feishu_written": false,
+    "formal_export_created": false,
+    "classroom_student_runtime_connected": false,
+    "provider_called": false,
+    "frontend_runtime_modified": false,
+    "backend_runtime_modified": false,
+    "old_sealed_stage_modified": false,
+    "full_repo_blind_rename_performed": false,
+    "teacher_facing_jarvis_wording_introduced": false,
+    "teacher_facing_xiaobei_wording_introduced": false,
+    "entered_1000E2": false,
+    "entered_1000F": false
+  },
+  "next_stage": "1000E1_R1_REVIEW_PENDING_BEFORE_1000E2"
+}

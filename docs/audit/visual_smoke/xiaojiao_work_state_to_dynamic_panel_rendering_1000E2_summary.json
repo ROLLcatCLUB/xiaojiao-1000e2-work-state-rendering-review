@@ -1,0 +1,136 @@
+{
+  "stage_code": "1000E2_WORK_STATE_TO_DYNAMIC_PANEL_RENDERING",
+  "visual_smoke_completed": true,
+  "real_frontend_modified": false,
+  "runtime_connected": false,
+  "screenshots": [
+    {
+      "page_id": "welcome",
+      "viewport": "desktop",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/welcome_desktop.png",
+      "width": 1440,
+      "height": 1100,
+      "bytes": 282574
+    },
+    {
+      "page_id": "welcome",
+      "viewport": "mobile",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/welcome_mobile.png",
+      "width": 390,
+      "height": 1100,
+      "bytes": 122692
+    },
+    {
+      "page_id": "role",
+      "viewport": "desktop",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/role_desktop.png",
+      "width": 1440,
+      "height": 1100,
+      "bytes": 289934
+    },
+    {
+      "page_id": "role",
+      "viewport": "mobile",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/role_mobile.png",
+      "width": 390,
+      "height": 1100,
+      "bytes": 128031
+    },
+    {
+      "page_id": "scope",
+      "viewport": "desktop",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/scope_desktop.png",
+      "width": 1440,
+      "height": 1100,
+      "bytes": 306274
+    },
+    {
+      "page_id": "scope",
+      "viewport": "mobile",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/scope_mobile.png",
+      "width": 390,
+      "height": 1100,
+      "bytes": 135435
+    },
+    {
+      "page_id": "rhythm",
+      "viewport": "desktop",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/rhythm_desktop.png",
+      "width": 1440,
+      "height": 1100,
+      "bytes": 309734
+    },
+    {
+      "page_id": "rhythm",
+      "viewport": "mobile",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/rhythm_mobile.png",
+      "width": 390,
+      "height": 1100,
+      "bytes": 140519
+    },
+    {
+      "page_id": "events",
+      "viewport": "desktop",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/events_desktop.png",
+      "width": 1440,
+      "height": 1100,
+      "bytes": 298136
+    },
+    {
+      "page_id": "events",
+      "viewport": "mobile",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/events_mobile.png",
+      "width": 390,
+      "height": 1100,
+      "bytes": 132731
+    },
+    {
+      "page_id": "materials",
+      "viewport": "desktop",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/materials_desktop.png",
+      "width": 1440,
+      "height": 1100,
+      "bytes": 291918
+    },
+    {
+      "page_id": "materials",
+      "viewport": "mobile",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/materials_mobile.png",
+      "width": 390,
+      "height": 1100,
+      "bytes": 128299
+    },
+    {
+      "page_id": "completion",
+      "viewport": "desktop",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/completion_desktop.png",
+      "width": 1440,
+      "height": 1100,
+      "bytes": 293697
+    },
+    {
+      "page_id": "completion",
+      "viewport": "mobile",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/completion_mobile.png",
+      "width": 390,
+      "height": 1100,
+      "bytes": 129133
+    },
+    {
+      "page_id": "dashboard_preview",
+      "viewport": "desktop",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/dashboard_preview_desktop.png",
+      "width": 1440,
+      "height": 1100,
+      "bytes": 297148
+    },
+    {
+      "page_id": "dashboard_preview",
+      "viewport": "mobile",
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/dashboard_preview_mobile.png",
+      "width": 390,
+      "height": 1100,
+      "bytes": 98244
+    }
+  ]
+}

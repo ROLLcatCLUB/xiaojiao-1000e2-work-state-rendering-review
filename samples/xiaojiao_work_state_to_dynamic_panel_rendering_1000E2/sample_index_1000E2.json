@@ -1,0 +1,73 @@
+{
+  "stage_code": "1000E2_WORK_STATE_TO_DYNAMIC_PANEL_RENDERING",
+  "states": [
+    "welcome",
+    "role",
+    "scope",
+    "rhythm",
+    "events",
+    "materials",
+    "completion",
+    "dashboard_preview"
+  ],
+  "pages": [
+    {
+      "state_id": "welcome",
+      "file": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_welcome_1000E2.html",
+      "title": "welcome"
+    },
+    {
+      "state_id": "role",
+      "file": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_role_1000E2.html",
+      "title": "role"
+    },
+    {
+      "state_id": "scope",
+      "file": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_scope_1000E2.html",
+      "title": "scope"
+    },
+    {
+      "state_id": "rhythm",
+      "file": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_rhythm_1000E2.html",
+      "title": "rhythm"
+    },
+    {
+      "state_id": "events",
+      "file": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_events_1000E2.html",
+      "title": "events"
+    },
+    {
+      "state_id": "materials",
+      "file": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_materials_1000E2.html",
+      "title": "materials"
+    },
+    {
+      "state_id": "completion",
+      "file": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_completion_1000E2.html",
+      "title": "completion"
+    },
+    {
+      "state_id": "dashboard_preview",
+      "file": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_dashboard_preview_1000E2.html",
+      "title": "dashboard preview"
+    }
+  ],
+  "screenshots": [
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/welcome_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/role_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/scope_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/rhythm_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/events_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/materials_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/completion_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/dashboard_preview_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/welcome_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/role_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/scope_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/rhythm_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/events_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/materials_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/completion_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/dashboard_preview_mobile.png"
+  ]
+}

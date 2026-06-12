@@ -1,0 +1,201 @@
+
+:root {
+  --paper-warm: #faf7f0;
+  --paper-mid: #f2ede3;
+  --paper-soft: #fffdf8;
+  --ink-deep: #2c2416;
+  --ink-mid: #5c5040;
+  --ink-light: #8a7d6a;
+  --ochre: #b87333;
+  --ochre-light: #f5e6d0;
+  --ochre-dim: #d4956a;
+  --moss: #5a7055;
+  --moss-light: #e8f0e5;
+  --divider: rgba(44, 36, 22, .10);
+  --shadow: 0 8px 32px rgba(44, 36, 22, .10);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink-deep);
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  background:
+    radial-gradient(circle at 8% 6%, rgba(245, 230, 208, .72), transparent 26%),
+    radial-gradient(circle at 86% 8%, rgba(232, 224, 208, .58), transparent 28%),
+    linear-gradient(180deg, #fff 0%, var(--paper-warm) 42%, #f6f1e8 100%);
+}
+.top {
+  position: fixed;
+  left: 38px;
+  top: 28px;
+  z-index: 2;
+  font-size: 20px;
+  font-weight: 800;
+}
+.progress {
+  position: fixed;
+  right: 38px;
+  top: 32px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--ink-light);
+  font-size: 12px;
+}
+.progress-track {
+  width: 116px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, .8);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(135deg, var(--ochre), var(--ochre-dim));
+}
+.page {
+  min-height: 100vh;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  padding: 92px 24px 56px;
+}
+.stage {
+  width: min(640px, calc(100vw - 40px));
+  display: grid;
+  gap: 24px;
+}
+.byline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: var(--ochre);
+  font-size: 13px;
+  font-weight: 800;
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ochre);
+}
+.hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.avatar {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--ochre), var(--ochre-dim));
+  color: #fff;
+  font-size: 24px;
+  font-weight: 800;
+  box-shadow: 0 14px 28px rgba(184, 115, 51, .18);
+}
+h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.28;
+}
+.micro {
+  margin: 10px 0 0;
+  color: var(--ink-light);
+  line-height: 1.65;
+}
+.panel {
+  padding: 22px;
+  border-radius: 22px;
+  background: rgba(255, 253, 248, .9);
+  border: 1px solid rgba(255, 255, 255, .72);
+  box-shadow: var(--shadow);
+}
+.choices, .actions, .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.pill, .button, .field-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(44, 36, 22, .12);
+  background: var(--paper-soft);
+  color: var(--ink-mid);
+  font-size: 15px;
+}
+.button.primary {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--ochre), var(--ochre-dim));
+  box-shadow: 0 12px 24px rgba(184, 115, 51, .2);
+}
+.field-group {
+  display: grid;
+  gap: 12px;
+}
+.field-label, .section-label {
+  color: var(--ink-light);
+  font-size: 12px;
+  font-weight: 800;
+}
+.group-stack {
+  display: grid;
+  gap: 22px;
+}
+.dashboard {
+  width: min(920px, calc(100vw - 40px));
+  display: grid;
+  gap: 18px;
+}
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: 16px;
+}
+.card {
+  border-radius: 18px;
+  border: 1px solid rgba(44, 36, 22, .12);
+  background: rgba(255, 253, 248, .92);
+  padding: 18px;
+  box-shadow: 0 8px 24px rgba(44, 36, 22, .06);
+}
+.card.accent {
+  background: var(--ochre-light);
+  border-color: rgba(184, 115, 51, .18);
+}
+.card h2, .card h3 {
+  margin: 0 0 12px;
+}
+.field-list {
+  display: grid;
+  gap: 8px;
+}
+.field-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid rgba(44, 36, 22, .08);
+  padding: 8px 0;
+  color: var(--ink-mid);
+}
+.field-row:last-child {
+  border-bottom: 0;
+}
+@media (max-width: 720px) {
+  .top { position: static; padding: 18px 20px 0; }
+  .progress { position: static; padding: 8px 20px 0; }
+  .page { padding-top: 36px; }
+  .hero { grid-template-columns: 1fr; }
+  h1 { font-size: 26px; }
+  .dashboard-grid { grid-template-columns: 1fr; }
+}

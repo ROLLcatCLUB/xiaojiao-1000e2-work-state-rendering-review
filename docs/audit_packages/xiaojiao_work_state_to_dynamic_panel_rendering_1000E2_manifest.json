@@ -1,0 +1,289 @@
+{
+  "package_name": "xiaojiao_work_state_to_dynamic_panel_rendering_1000E2",
+  "stage_code": "1000E2_WORK_STATE_TO_DYNAMIC_PANEL_RENDERING",
+  "final_status": "XIAOJIAO_WORK_STATE_TO_DYNAMIC_PANEL_RENDERING_PASS",
+  "marker": "ALL_1000E2_WORK_STATE_TO_DYNAMIC_PANEL_RENDERING_CHECKS_OK",
+  "generated_at": "2026-06-12T22:09:07+08:00",
+  "zip_path": "docs/audit_packages/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.zip",
+  "zip_entry_count": 42,
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_entries": [
+    "docs/foundation/xiaojiao_art_teacher_pre_class_workbench_implementation_blueprint_1000E0.json",
+    "docs/foundation/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1.json",
+    "docs/foundation/xiaojiao_dynamic_work_panel_contract_1000C.json",
+    "docs/foundation/xiaojiao_agent_action_policy_and_work_state_contract_1000D.json",
+    "docs/foundation/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.md",
+    "docs/foundation/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.json",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/work_state_fixture_1000E2.json",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/work_view_composer_contract_1000E2.json",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/work_state_renderer_1000E2.js",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/work_state_renderer_1000E2.css",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/sample_index_1000E2.json",
+    "docs/audit/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_report.md",
+    "docs/audit/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_result.json",
+    "docs/audit/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_checklist.json",
+    "docs/audit_packages/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_manifest.json",
+    "scripts/validate_xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.py",
+    "scripts/visual_smoke_xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.js",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_welcome_1000E2.html",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_role_1000E2.html",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_scope_1000E2.html",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_rhythm_1000E2.html",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_events_1000E2.html",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_materials_1000E2.html",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_completion_1000E2.html",
+    "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_dashboard_preview_1000E2.html",
+    "docs/audit/visual_smoke/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_summary.json",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/welcome_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/role_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/scope_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/rhythm_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/events_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/materials_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/completion_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/dashboard_preview_desktop.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/welcome_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/role_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/scope_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/rhythm_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/events_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/materials_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/completion_mobile.png",
+    "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/dashboard_preview_mobile.png"
+  ],
+  "entries": [
+    {
+      "path": "docs/foundation/xiaojiao_art_teacher_pre_class_workbench_implementation_blueprint_1000E0.json",
+      "size": 23392,
+      "sha256": "3532AE1034CB99AD1D94FCFD8B2ED131C18AB18B754A7B0EA9D60EBC65CF7C4D"
+    },
+    {
+      "path": "docs/foundation/xiaojiao_art_teacher_pre_class_workbench_guided_onboarding_static_mock_1000E1_R1.json",
+      "size": 10756,
+      "sha256": "222CE056CA7E4CDC2BBAF97BA9382B21D25D51FEEF8F13E315B11D98D01CA14D"
+    },
+    {
+      "path": "docs/foundation/xiaojiao_dynamic_work_panel_contract_1000C.json",
+      "size": 6274,
+      "sha256": "42EC3314878AA36D38DE2C6512918FFEEF5A87EE396CED241D8B11346F23426E"
+    },
+    {
+      "path": "docs/foundation/xiaojiao_agent_action_policy_and_work_state_contract_1000D.json",
+      "size": 6539,
+      "sha256": "23CFD035C068F6D62B7CF2396718A0B893523C26A8D056D314C9491895E46CB8"
+    },
+    {
+      "path": "docs/foundation/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.md",
+      "size": 894,
+      "sha256": "EB9ECE5457CE87DEC1F603B795847A4DF5C1842322EB59874C626A7C1EE038AC"
+    },
+    {
+      "path": "docs/foundation/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.json",
+      "size": 1923,
+      "sha256": "E37A915C47C7AB930BD2BAF8BEA643625A5C31A96DFF562388C12AA25B13BAEB"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/work_state_fixture_1000E2.json",
+      "size": 11485,
+      "sha256": "E4D082C44EE694B5BD5C29CC5528B1AE0FA1A348E627DC69A0C5E002F4915031"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/work_view_composer_contract_1000E2.json",
+      "size": 1369,
+      "sha256": "310373A91FB2AEF1A9CAF6219896F563706D1659C10F12899A0FD949A3D7E08F"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/work_state_renderer_1000E2.js",
+      "size": 4556,
+      "sha256": "2AF55CDCF4A0BE8368ABC73C66D033ACD53EC49EE2BB9C4EB6E9C4F4CC0755CC"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/work_state_renderer_1000E2.css",
+      "size": 4200,
+      "sha256": "A31F1BE34B6A2AFABFFD2459426C18819797E5283834EF79310325E457B01E4F"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/sample_index_1000E2.json",
+      "size": 3325,
+      "sha256": "90B523B9D815E8EE8313F8E6A74DEBE26C228F0B6D0BC769494E1FFB5B4240A2"
+    },
+    {
+      "path": "docs/audit/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_report.md",
+      "size": 603,
+      "sha256": "3AD5E7945B5D9C78E560BA523C08B98AFB6CE442F953CC3B84BFE32A40D982A3"
+    },
+    {
+      "path": "docs/audit/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_result.json",
+      "size": 1109,
+      "sha256": "2242293A21B6E622912C77F3F478B8716CF09567904A420743163C51261A4980"
+    },
+    {
+      "path": "docs/audit/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_checklist.json",
+      "size": 1698,
+      "sha256": "FD2E9DBB7BCE3056590143C601EEFFF2FDE67716481850D4C0BC4EDC5F6E567C"
+    },
+    {
+      "path": "docs/audit_packages/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_manifest.json",
+      "size": null,
+      "sha256": "SELF_REFERENTIAL"
+    },
+    {
+      "path": "scripts/validate_xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.py",
+      "size": 12748,
+      "sha256": "401F1FF22D7F16B171D4632D439781A1F1810115EE4830B6D724D60A2F7A694C"
+    },
+    {
+      "path": "scripts/visual_smoke_xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.js",
+      "size": 3325,
+      "sha256": "0DCFF77BCAAA2521B5FF8A17CC561BDFBF60B06999C3009F3E840087844451F3"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_welcome_1000E2.html",
+      "size": 7344,
+      "sha256": "D2071A7D6F2FE4357FC679034EEBB9FA2AB062BA07D5E0A92E5DBAC92245D12F"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_role_1000E2.html",
+      "size": 7338,
+      "sha256": "C782D7D8D7CD5C0CCB85FD3BC04F486B9EC360024B53368A90686241E5119D5F"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_scope_1000E2.html",
+      "size": 7340,
+      "sha256": "994C19D00B7012D6580F5C45C588B16D4ABA51BE8597A15FC6C5CDFC136A94A6"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_rhythm_1000E2.html",
+      "size": 7342,
+      "sha256": "E434345E140FCCF53412E3EC5501C603A30544EA60DC2C191FB2322A71709371"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_events_1000E2.html",
+      "size": 7342,
+      "sha256": "13C4A98C9B8164D240CB623FB8E1936D9333A30DB163869ADCAD28DEA73405E4"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_materials_1000E2.html",
+      "size": 7348,
+      "sha256": "4D304617F58EEC7CE52428131E9009FB9BD751BFECDC94F6FEFA6AAA88FC9E2B"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_completion_1000E2.html",
+      "size": 7350,
+      "sha256": "2DB4EEB649E87537D9E886D51745BD6865840755B6488C3DC71F90AB9165B953"
+    },
+    {
+      "path": "samples/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/state_dashboard_preview_1000E2.html",
+      "size": 7364,
+      "sha256": "549E4335464BFC80ED146F2C59035D2E37F03EFD3DD3EC16BFFCE77EFB8CC420"
+    },
+    {
+      "path": "docs/audit/visual_smoke/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2_summary.json",
+      "size": 4179,
+      "sha256": "FFAAE7C6899E14CC823349A1757565A5DA47F1E9E40FF0B9735AB7E6AE60EA56"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/welcome_desktop.png",
+      "size": 282574,
+      "sha256": "258F4D6D9F0E6FA47E4DB27FBF3619AAE91D7CAFF5B91A1A60150CD27F9C6378"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/role_desktop.png",
+      "size": 289934,
+      "sha256": "CF5EA6E108F1D5C4996C6F98314FCF0E63AB636A1BC135F8CA2529AE32751ED1"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/scope_desktop.png",
+      "size": 306274,
+      "sha256": "32DFA7F48A4E60A83D0974992D8D610BF8B61DE18FF158258146F10F618A244A"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/rhythm_desktop.png",
+      "size": 309734,
+      "sha256": "D83637868FD30AEBF8DD4A38D4B6442461BA48B09F4C91F8D957BBF719FB4A30"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/events_desktop.png",
+      "size": 298136,
+      "sha256": "B7259772C22DB2FB169F1A85DDAABC84BC57EBDA588053D6496E29798B4C8542"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/materials_desktop.png",
+      "size": 291918,
+      "sha256": "A173092002C5B14A5934E0D810474A69B5B1C433B6519A0D9AD16B8A1F09DBAC"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/completion_desktop.png",
+      "size": 293697,
+      "sha256": "87889DECF0B798B833DE415B85DF35012E94BB48B7EDE3CF433B2DC4D5709831"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/dashboard_preview_desktop.png",
+      "size": 297148,
+      "sha256": "0902361BC429D4166CA3A5C3775E3359FECC369F99CFA334E5B45D3EB7A0B206"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/welcome_mobile.png",
+      "size": 122692,
+      "sha256": "F338B2A64B9E5D1E46F987045757CB87507A1CA99E9C38D5D172FF467CA90F52"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/role_mobile.png",
+      "size": 128031,
+      "sha256": "859720CCE85E5ACD51205BC3DACA2501E764D483BA4EA5C844B7324151B05DCD"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/scope_mobile.png",
+      "size": 135435,
+      "sha256": "DD237B0953FB4E37AC20D4B3F4EFC6FB05C7484B1CA4DCE64327541D01799E59"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/rhythm_mobile.png",
+      "size": 140519,
+      "sha256": "492AB323B54F81C35CAFCFEE642B67133647E51752C3A50B9AA34992DFF5F1BA"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/events_mobile.png",
+      "size": 132731,
+      "sha256": "E5860F6A12B192AC024AA74896A269D7CD9DFFD3100A893915235356ECCC7067"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/materials_mobile.png",
+      "size": 128299,
+      "sha256": "34D92828DDBA00D9EB9C018CEA735D1F141F176B6DEA1A33863479CB4D44D6D9"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/completion_mobile.png",
+      "size": 129133,
+      "sha256": "B62067CA52C69D2881216C0BE0453F4BB15316CA82B7BC74C6157374387B3359"
+    },
+    {
+      "path": "docs/audit/screenshots/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2/dashboard_preview_mobile.png",
+      "size": 98244,
+      "sha256": "C106D838A2BFC96BBF53CB053AAA12CF783A444F5E5CF6B50B01C771EE9F519E"
+    },
+    {
+      "path": "docs/audit_packages/xiaojiao_work_state_to_dynamic_panel_rendering_1000E2.zip",
+      "size": 3390592,
+      "sha256": "DABEA46E00285B70793748876573087ECAA49843FD743970F53E8F19F056B10F",
+      "zip_membership": "not included inside itself"
+    }
+  ],
+  "boundary": {
+    "real_ui_implemented": false,
+    "real_frontend_modified": false,
+    "runtime_connected": false,
+    "provider_called": false,
+    "database_written": false,
+    "memory_written": false,
+    "feishu_written": false,
+    "formal_export_created": false,
+    "classroom_student_runtime_connected": false,
+    "old_sealed_stage_modified": false,
+    "full_repo_blind_rename_performed": false,
+    "entered_1000E3": false,
+    "entered_1000F": false
+  },
+  "next_stage": "1000E2_REVIEW_PENDING_BEFORE_1000E3"
+}
